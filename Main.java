@@ -191,16 +191,16 @@ public class Main {
         candidate2.displayCandidate();
 
         // Compare candidates
-        System.out.println("\n=== CANDIDATE COMPARISON ===");
+        System.out.println("\nCANDIDATE COMPARISON");
 
-        if (candidate1.getScore() > candidate2.getScore()) {
-            System.out.println(candidate1.getName()
-                    + " has a higher score.");
-        } else if (candidate2.getScore() > candidate1.getScore()) {
-            System.out.println(candidate2.getName()
-                    + " has a higher score.");
-        } else {
-            System.out.println("Both candidates have equal scores.");
-        }
-    }
+int score1 = candidate1.getScore();
+int score2 = candidate2.getScore();
+
+if (score1 > score2) {
+    System.out.println(candidate1.getName() + " has a higher score.");
+} else if (score1 < score2) {
+    System.out.println(candidate2.getName() + " has a higher score.");
+} else {
+    System.out.println("Both candidates have equal scores.");
 }
+    
